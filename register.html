@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Регистрация — Хекслет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Хекслет" class="brand-logo" />
+      </a>
+      <div class="header-actions">
+        <nav class="nav">
+          <a href="index.html" class="nav-link">Главная</a>
+          <a href="stats.html" class="nav-link">Прогресс</a>
+          <a href="about.html" class="nav-link">О портале</a>
+        </nav>
+        <div id="authArea"></div>
+        <button class="theme-toggle" type="button" data-theme-toggle>🌙 Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section auth-page">
+    <div class="container auth-layout auth-layout-register">
+      <section class="glass-card auth-card">
+        <p class="section-label">Регистрация</p>
+        <h1 class="section-title">Создать аккаунт студента</h1>
+        <p class="section-text">После регистрации твой прогресс будет сохраняться в отдельном кабинете.</p>
+
+        <form id="registerForm" class="auth-form">
+          <label class="form-label">Имя и фамилия
+            <input id="registerName" class="search-input" type="text" placeholder="Например: Егор Летов"  />
+          </label>
+          <label class="form-label">Email
+            <input id="registerEmail" class="search-input" type="email" placeholder="student@example.com" />
+          </label>
+          <label class="form-label">Пароль
+            <input id="registerPassword" class="search-input" type="password" placeholder="Минимум 6 символов" />
+          </label>
+          <label class="form-label">Подтвердите пароль
+            <input id="registerConfirmPassword" class="search-input" type="password" placeholder="Повтори пароль" />
+          </label>
+          <button class="button button-primary" type="submit">Создать аккаунт</button>
+          <p id="authFeedback" class="feedback-line"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>

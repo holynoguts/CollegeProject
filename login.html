@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вход — Хекслет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Hexlet College" class="brand-logo" />
+      </a>
+      <div class="header-actions">
+        <nav class="nav">
+          <a href="index.html" class="nav-link">Главная</a>
+          <a href="stats.html" class="nav-link">Прогресс</a>
+          <a href="about.html" class="nav-link">О портале</a>
+        </nav>
+        <div id="authArea"></div>
+        <button class="theme-toggle" type="button" data-theme-toggle>🌙 Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section auth-page">
+    <div class="container auth-layout">
+      <section class="glass-card auth-card">
+        <p class="section-label">Вход</p>
+        <h1 class="section-title">Войти в учебный кабинет</h1>
+        <p class="section-text">Войди в свой учебный аккаунт, чтобы продолжить обучение и отслеживать личный прогресс.</p>
+
+        <form id="loginForm" class="auth-form">
+          <label class="form-label">Email
+            <input id="loginEmail" class="search-input" type="email" placeholder="student@example.com" />
+          </label>
+          <label class="form-label">Пароль
+            <input id="loginPassword" class="search-input" type="password" placeholder="Минимум 6 символов" />
+          </label>
+          <button class="button button-primary" type="submit">Войти</button>
+          <p id="authFeedback" class="feedback-line"></p>
+        </form>
+      </section>
+
+      <aside class="glass-card auth-card auth-side-card">
+        <p class="section-label">Личный кабинет</p>
+        <h2 class="section-title section-title-small">Продолжай обучение в удобном темпе</h2>
+        <ul class="feature-list">
+          <li>Отдельный прогресс по всем трём курсам.</li>
+          <li>Пошаговое прохождение уроков с теорией, тестами и практикой.</li>
+          <li>Статистика обучения и достижения в одном разделе.</li>
+          <li>Сохранение результатов между посещениями портала.</li>
+        </ul>
+        <a class="button button-secondary" href="register.html">Создать свой аккаунт</a>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>

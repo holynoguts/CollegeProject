@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Главная - Хекслет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Hexlet College" class="brand-logo" />
+      </a>
+
+      <div class="header-actions">
+        <nav class="nav">
+          <a href="index.html" class="nav-link active">Главная</a>
+          <a href="stats.html" class="nav-link">Прогресс</a>
+          <a href="about.html" class="nav-link">О портале</a>
+        </nav>
+        <div id="authArea"></div>
+        <button class="theme-toggle" type="button" data-theme-toggle>🌙 Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-official">
+      <div class="container hero-grid">
+        <div>
+          <p class="badge">Официальный портал</p>
+          <h1 class="hero-title">Образовательный портал веб-разработки</h1>
+          <p class="hero-text">
+            Изучай HTML + CSS, Python и JavaScript шаг за шагом.
+          </p>
+          <div class="hero-actions">
+            <a href="#courses" class="button button-primary">Перейти к курсам</a>
+            <a href="stats.html" class="button button-secondary">Посмотреть прогресс</a>
+          </div>
+        </div>
+
+        <div class="glass-card hero-side-card official-side-card">
+          <h2>Что вы изучите на курсах</h2>
+          <ul class="feature-list">
+            <li>30 последовательных уроков в каждом курсе</li>
+            <li>Понятное объяснение тем от основ к более сложным задачам</li>
+            <li>Практические задания после каждой темы</li>
+            <li>Тесты для проверки знаний и закрепления материала</li>
+            <li>Реальные примеры кода для HTML + CSS, Python и JavaScript</li>
+            <li>Пошаговое освоение веб-разработки и программирования с нуля</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section section-tight">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Курсы</p>
+            <h2 class="section-title">Выбери направление</h2>
+          </div>
+        </div>
+
+        <div class="filter-bar glass-card">
+          <input id="courseSearchInput" class="search-input" type="text" placeholder="Поиск курса: HTML, Python, JavaScript..." />
+          <p id="courseSearchInfo" class="filter-info">Отображены все курсы.</p>
+        </div>
+
+        <div id="coursesGrid" class="course-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-tight">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-label">Новости портала</p>
+            <h2 class="section-title">Что нового</h2>
+          </div>
+        </div>
+
+        <div class="news-grid">
+          <article class="news-card glass-card">
+            <span class="news-badge">Обновление</span>
+            <h3>Открыты три учебных направления</h3>
+            <p>На портале доступны курсы по HTML + CSS, Python и JavaScript. Каждый из них состоит из 30 уроков с теорией, тестами и практикой.</p>
+          </article>
+
+          <article class="news-card glass-card">
+            <span class="news-badge">Практика</span>
+            <h3>Проверка решений стала строже</h3>
+            <p>Практика засчитывается только при полностью правильном ответе. Если пользователь часто ошибается, появляется кнопка показа решения.</p>
+          </article>
+
+          <article class="news-card glass-card">
+            <span class="news-badge">Статистика</span>
+            <h3>Добавлены достижения и статистика</h3>
+            <p>Теперь студент может смотреть общий прогресс и открытые награды на странице прогресса.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner footer-inner-wide">
+      <div>
+        <p class="footer-title">Хекслет</p>
+        <p>Учебный портал для изучения HTML + CSS, Python и JavaScript</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Главная</a>
+        <a href="stats.html">Прогресс</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>

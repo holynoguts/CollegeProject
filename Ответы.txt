@@ -1,0 +1,545 @@
+=== HTML + CSS ===
+Урок 1. Что делают HTML и CSS
+Тест: HTML
+Практика:
+<h1>Мой сайт</h1>
+
+Урок 2. Базовая структура HTML-документа
+Тест: body
+Практика:
+<body>
+  <p>Привет</p>
+</body>
+
+Урок 3. Заголовки и абзацы
+Тест: h1
+Практика:
+<h1>Главная</h1>
+<p>Добро пожаловать</p>
+
+Урок 4. Ссылки и изображения
+Тест: href
+Практика:
+<a href="https://example.com">Сайт</a>
+
+Урок 5. Списки
+Тест: ul
+Практика:
+<ul>
+  <li>HTML</li>
+  <li>CSS</li>
+</ul>
+
+Урок 6. Семантические теги
+Тест: main
+Практика:
+<section>
+  <h2>О курсе</h2>
+</section>
+
+Урок 7. Таблицы
+Тест: th
+Практика:
+<table>
+  <tr>
+    <th>Имя</th>
+    <th>Балл</th>
+  </tr>
+</table>
+
+Урок 8. Формы
+Тест: form
+Практика:
+<form>
+  <input type="text">
+  <button>Отправить</button>
+</form>
+
+Урок 9. Label и доступность формы
+Тест: for и id
+Практика:
+<label for="user-name">Имя</label>
+<input id="user-name" type="text">
+
+Урок 10. Классы, id и CSS-селекторы
+Тест: .
+Практика:
+<div class="card"></div>
+
+Урок 11. Цвета и фон
+Тест: color
+Практика:
+color: purple;
+
+Урок 12. Шрифты и текст
+Тест: font-size
+Практика:
+font-size: 32px;
+
+Урок 13. Блочная модель
+Тест: padding
+Практика:
+padding: 20px;
+
+Урок 14. display: block и inline
+Тест: block
+Практика:
+.item {
+  display: block;
+}
+
+Урок 15. Flexbox
+Тест: display: flex;
+Практика:
+.container {
+  display: flex;
+}
+
+Урок 16. Выравнивание во Flexbox
+Тест: justify-content
+Практика:
+justify-content: center;
+
+Урок 17. CSS Grid
+Тест: display: grid;
+Практика:
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+Урок 18. Позиционирование
+Тест: fixed
+Практика:
+position: fixed;
+top: 0;
+
+Урок 19. Псевдоклассы
+Тест: :hover
+Практика:
+.button:hover {
+  opacity: 0.8;
+}
+
+Урок 20. Границы и тени
+Тест: box-shadow
+Практика:
+border: 1px solid #ccc;
+
+Урок 21. Отступы и выравнивание текста
+Тест: text-align
+Практика:
+text-align: center;
+
+Урок 22. Адаптивные изображения
+Тест: max-width: 100%;
+Практика:
+max-width: 100%;
+height: auto;
+
+Урок 23. Media queries
+Тест: @media
+Практика:
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+}
+
+Урок 24. Переходы и анимация
+Тест: transition
+Практика:
+transition: background-color 0.3s ease;
+
+Урок 25. Transform
+Тест: scale() в transform
+Практика:
+transform: scale(1.05);
+
+Урок 26. CSS-переменные
+Тест: --primary: #7b61ff;
+Практика:
+:root {
+  --main-color: purple;
+}
+.title {
+  color: var(--main-color);
+}
+
+Урок 27. Навигация и меню
+Тест: nav
+Практика:
+<nav>
+  <a href="#">Главная</a>
+  <a href="#">Курсы</a>
+</nav>
+
+Урок 28. Карточки и компоненты
+Тест: div
+Практика:
+<div class="card">
+  <h3>Курс</h3>
+  <p>HTML + CSS</p>
+</div>
+
+Урок 29. Стилизация формы
+Тест: :focus
+Практика:
+input {
+  padding: 12px;
+}
+
+Урок 30. Доступность и финальная сборка страницы
+Тест: alt
+Практика:
+<img src="image.jpg" alt="Учебный курс">
+
+=== Python ===
+Урок 1. Функция print() и первый скрипт
+Тест: print()
+Практика:
+print('Привет, Python!')
+
+Урок 2. Переменные
+Тест: name = 'Tom'
+Практика:
+age = 18
+
+Урок 3. Ввод данных
+Тест: строку
+Практика:
+name = input()
+
+Урок 4. Числа и арифметика
+Тест: %
+Практика:
+result = 7 * 3
+
+Урок 5. Строки
+Тест: str
+Практика:
+title = 'Python'
+
+Урок 6. Условие if
+Тест: if
+Практика:
+if age > 17:
+    print('Adult')
+
+Урок 7. Сравнение и логические операторы
+Тест: and
+Практика:
+if x > 0 and x < 10:
+    print('OK')
+
+Урок 8. Цикл while
+Тест: while
+Практика:
+i = 1
+while i <= 3:
+    print(i)
+    i += 1
+
+Урок 9. Цикл for и range
+Тест: границу диапазона
+Практика:
+for i in range(5):
+    print(i)
+
+Урок 10. Списки
+Тест: [1, 2]
+Практика:
+numbers = [1, 2, 3]
+
+Урок 11. Методы списков
+Тест: append()
+Практика:
+numbers.append(4)
+
+Урок 12. Срезы списков и строк
+Тест: элементы с индексами 1 и 2
+Практика:
+part = nums[:2]
+
+Урок 13. Кортежи и множества
+Тест: set
+Практика:
+colors = {'red', 'blue'}
+
+Урок 14. Словари
+Тест: user['name']
+Практика:
+user = {'name': 'Ana'}
+
+Урок 15. Функции
+Тест: def
+Практика:
+def greet():
+    print('Hi')
+
+Урок 16. Параметры и return
+Тест: return
+Практика:
+def square(x):
+    return x * x
+
+Урок 17. Область видимости
+Тест: локальная
+Практика:
+def set_name():
+    name = 'Tom'
+
+Урок 18. Обработка ошибок
+Тест: except
+Практика:
+try:
+    number = int(text)
+except ValueError:
+    print('Ошибка')
+
+Урок 19. Модули и import
+Тест: import math
+Практика:
+import math
+
+Урок 20. Методы строк
+Тест: strip()
+Практика:
+clean = text.strip()
+
+Урок 21. Вложенные циклы
+Тест: вложенные циклы
+Практика:
+for i in range(2):
+    for j in range(2):
+        print(i, j)
+
+Урок 22. List comprehension
+Тест: новый список
+Практика:
+squares = [x * x for x in [1, 2, 3]]
+
+Урок 23. Чтение файла
+Тест: 'r'
+Практика:
+file = open('data.txt', 'r')
+
+Урок 24. Запись в файл
+Тест: 'w'
+Практика:
+file = open('report.txt', 'w')
+
+Урок 25. Классы
+Тест: class
+Практика:
+class Student:
+    pass
+
+Урок 26. Объекты и self
+Тест: self
+Практика:
+class User:
+    def hello(self):
+        print('Hi')
+
+Урок 27. Сортировка и lambda
+Тест: отсортированный новый список
+Практика:
+result = sorted(nums)
+
+Урок 28. Полезные встроенные функции
+Тест: len()
+Практика:
+total = len(items)
+
+Урок 29. Мини-программа: список дел
+Тест: list
+Практика:
+tasks = []
+
+Урок 30. Структура итоговой программы
+Тест: функции
+Практика:
+def main():
+    print('Start')
+
+=== JavaScript ===
+Урок 1. Что такое JavaScript
+Тест: Для логики и интерактива
+Практика:
+console.log('Hello JS');
+
+Урок 2. Переменные let и const
+Тест: const
+Практика:
+let userName = 'Alex';
+
+Урок 3. Типы данных
+Тест: boolean
+Практика:
+const isOpen = true;
+
+Урок 4. Операторы
+Тест: ===
+Практика:
+const total = 5 + 7;
+
+Урок 5. if / else
+Тест: else
+Практика:
+if (score > 50) {
+  console.log('Passed');
+}
+
+Урок 6. Цикл for
+Тест: for
+Практика:
+for (let i = 0; i < 3; i++) {
+  console.log(i);
+}
+
+Урок 7. Цикл while
+Тест: while
+Практика:
+let i = 1;
+while (i < 3) {
+  console.log(i);
+  i++;
+}
+
+Урок 8. Функции
+Тест: function hello()
+Практика:
+function greet() {
+  console.log('Hi');
+}
+
+Урок 9. Массивы
+Тест: arr[0]
+Практика:
+const skills = ['HTML', 'CSS', 'JS'];
+
+Урок 10. Объекты
+Тест: user.name
+Практика:
+const user = { name: 'Ana' };
+
+Урок 11. Методы массивов
+Тест: push()
+Практика:
+skills.push('React');
+
+Урок 12. Поиск элементов DOM
+Тест: DOM-элемент с таким id
+Практика:
+const app = document.getElementById('app');
+
+Урок 13. Изменение текста
+Тест: textContent
+Практика:
+title.textContent = 'Привет';
+
+Урок 14. Событие click
+Тест: addEventListener
+Практика:
+button.addEventListener('click', function () {
+  console.log('Click');
+});
+
+Урок 15. Формы и submit
+Тест: Отменяет стандартное действие
+Практика:
+form.addEventListener('submit', function (event) {
+  event.preventDefault();
+});
+
+Урок 16. classList и стили
+Тест: classList.add()
+Практика:
+card.classList.add('active');
+
+Урок 17. Создание элементов
+Тест: document.createElement('div')
+Практика:
+const p = document.createElement('p');
+p.textContent = 'Новый текст';
+app.append(p);
+
+Урок 18. Удаление элементов
+Тест: card.remove()
+Практика:
+item.remove();
+
+Урок 19. Событие input
+Тест: input
+Практика:
+field.addEventListener('input', function () {
+  console.log(field.value);
+});
+
+Урок 20. localStorage
+Тест: localStorage.setItem()
+Практика:
+localStorage.setItem('theme', 'dark');
+
+Урок 21. JSON stringify и parse
+Тест: JSON.stringify()
+Практика:
+const raw = JSON.stringify(user);
+
+Урок 22. map и filter
+Тест: map
+Практика:
+const doubled = nums.map(function (item) {
+  return item * 2;
+});
+
+Урок 23. Стрелочные функции
+Тест: () => {}
+Практика:
+const sayHi = () => {
+  console.log('Hi');
+};
+
+Урок 24. Шаблонные строки
+Тест: Обратные
+Практика:
+const message = `Привет, ${userName}`;
+
+Урок 25. Дата и время
+Тест: new Date()
+Практика:
+const now = new Date();
+
+Урок 26. setTimeout и setInterval
+Тест: Запускает код один раз позже
+Практика:
+setTimeout(function () {
+  console.log('Hello');
+}, 1000);
+
+Урок 27. Валидация формы
+Тест: Чтобы проверить данные перед обработкой
+Практика:
+if (!name.value.trim()) {
+  alert('Введите имя');
+}
+
+Урок 28. Условный рендеринг
+Тест: Перерисовывают интерфейс
+Практика:
+if (items.length === 0) {
+  empty.textContent = 'Нет данных';
+}
+
+Урок 29. Структура мини-приложения
+Тест: Разделение логики по файлам и функциям
+Практика:
+function renderItems() {
+  console.log('Render');
+}
+
+Урок 30. Финальный урок: учебный портал
+Тест: Данные в localStorage
+Практика:
+localStorage.setItem('progress', 'done');

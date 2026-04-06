@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Прогресс - Хекслет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Хекслет" class="brand-logo" />
+      </a>
+      <div class="header-actions">
+        <nav class="nav">
+          <a href="index.html" class="nav-link">Главная</a>
+          <a href="stats.html" class="nav-link active">Прогресс</a>
+          <a href="about.html" class="nav-link">О портале</a>
+        </nav>
+        <div id="authArea"></div>
+        <button class="theme-toggle" type="button" data-theme-toggle>🌙 Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-label">Статистика</p>
+          <h1 class="section-title">Твой учебный прогресс</h1>
+        </div>
+      </div>
+
+      <div id="statsSummary" class="summary-grid"></div>
+
+      <div class="dashboard-grid">
+        <section class="glass-card user-dashboard-card">
+          <p class="section-label">Пользователь</p>
+          <div id="currentUserPanel"></div>
+        </section>
+
+        <section class="glass-card leaderboard-card">
+          <p class="section-label">Рейтинг студентов</p>
+          <h2 class="section-title section-title-small">Таблица активности</h2>
+          <div id="leaderboardList" class="leaderboard-list"></div>
+        </section>
+      </div>
+
+
+      <div class="section-head section-head-compact">
+          <div>
+            <p class="section-label">Награды</p>
+            <h2 class="section-title section-title-small">Достижения</h2>
+          </div>
+        </div>
+
+        <div id="achievementList" class="achievement-grid"></div>
+      <div id="statsGrid" class="stats-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner footer-inner-wide">
+      <div>
+        <p class="footer-title">Хекслет</p>
+        <p>Учебный портал для изучения HTML + CSS, Python и JavaScript</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Главная</a>
+        <a href="stats.html">Прогресс</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>

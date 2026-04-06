@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Курс — Хекслет</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Hexlet College" class="brand-logo" />
+      </a>
+
+      <div class="header-actions">
+        <nav class="nav">
+          <a href="index.html" class="nav-link">Главная</a>
+          <a href="stats.html" class="nav-link">Прогресс</a>
+          <a href="about.html" class="nav-link">О портале</a>
+        </nav>
+        <div id="authArea"></div>
+        <button class="theme-toggle" type="button" data-theme-toggle>🌙 Тёмная тема</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="course-top glass-card course-banner">
+        <div class="course-banner-main">
+          <div class="course-logo-wrap">
+            <img id="courseHeroImage" src="" alt="Логотип курса" class="course-hero-image" />
+          </div>
+          <div>
+            <p class="section-label" id="courseCategory">Курс</p>
+            <h1 class="section-title" id="courseTitle">Загрузка курса...</h1>
+            <p class="section-text" id="courseDescription"></p>
+          </div>
+        </div>
+
+        <div class="course-summary">
+          <div class="stat-chip">
+            <span>Всего уроков</span>
+            <strong id="lessonTotal">0</strong>
+          </div>
+          <div class="stat-chip">
+            <span>Завершено</span>
+            <strong id="lessonDone">0</strong>
+          </div>
+          <div class="stat-chip">
+            <span>Текущий урок</span>
+            <strong id="currentLessonNumber">1</strong>
+          </div>
+          <div class="course-progress-inline">
+            <div class="progress-bar progress-bar-wide">
+              <div id="courseProgressBar" class="progress-fill progress-fill-animated" style="width: 0%"></div>
+            </div>
+            <p id="courseProgressText" class="progress-line">Общий прогресс курса: 0%</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-layout">
+        <aside class="lesson-sidebar glass-card">
+          <div class="sidebar-head">
+            <h2>Содержание курса</h2>
+            <p>Уроки идут по порядку: сначала теория, потом тест, затем практика. Следующий урок открывается после правильного ответа.</p>
+            <input id="lessonSearchInput" class="search-input sidebar-search" type="text" placeholder="Поиск урока по теме..." />
+          </div>
+          <div id="lessonNav" class="lesson-nav"></div>
+        </aside>
+
+        <section class="lesson-workspace">
+          <article class="glass-card lesson-work-card">
+            <div class="lesson-topbar">
+              <div>
+                <p class="lesson-kicker" id="lessonStepLabel">Урок 1</p>
+                <h2 id="lessonTitle">Загрузка урока...</h2>
+                <p id="lessonShortInfo" class="section-text"></p>
+              </div>
+              <div class="lesson-badges">
+                <span class="tag" id="lessonStatusTag">Не завершён</span>
+              </div>
+            </div>
+
+            <div class="step-tabs" id="stepTabs">
+              <button class="step-tab active" data-step="theory">1. Теория</button>
+              <button class="step-tab" data-step="test">2. Тест</button>
+              <button class="step-tab" data-step="practice">3. Практика</button>
+            </div>
+
+            <section class="lesson-panel active" id="panel-theory">
+              <h3>Теоретическая часть</h3>
+              <div id="theoryContent" class="theory-content"></div>
+              <div class="panel-actions">
+                <button id="toTestButton" class="button button-primary">Дальше: перейти к тесту</button>
+              </div>
+            </section>
+
+            <section class="lesson-panel" id="panel-test">
+              <h3>Проверка теории</h3>
+              <p id="testQuestion" class="test-question"></p>
+              <div id="testOptions" class="test-options"></div>
+              <div class="panel-actions">
+                <button id="checkTestButton" class="button button-secondary">Проверить ответ</button>
+                <button id="toPracticeButton" class="button button-primary" disabled>Открыть практику</button>
+              </div>
+              <p id="testFeedback" class="feedback-line"></p>
+              <button id="showTestSolutionButton" class="button button-outline hidden" type="button">Показать решение</button>
+              <div id="testSolutionBox" class="solution-box hidden"></div>
+            </section>
+
+            <section class="lesson-panel" id="panel-practice">
+              <h3>Практическое задание</h3>
+              <p id="practiceTask" class="practice-task"></p>
+              <div class="editor-shell">
+                <div class="editor-toolbar">
+                  <span class="editor-dot red"></span>
+                  <span class="editor-dot yellow"></span>
+                  <span class="editor-dot green"></span>
+                  <span id="editorFileName" class="editor-label">index.html</span>
+                  <span id="editorLessonLabel" class="editor-lesson-label"></span>
+                </div>
+                <textarea id="practiceInput" class="practice-input" placeholder="Введи здесь свой код или ответ..."></textarea>
+              </div>
+              <div class="panel-actions panel-actions-wrap">
+                <button id="checkPracticeButton" class="button button-secondary">Проверить решение</button>
+                <button id="nextLessonButton" class="button button-primary" disabled>Следующий урок</button>
+              </div>
+              <p id="practiceFeedback" class="feedback-line"></p>
+              <button id="showPracticeSolutionButton" class="button button-outline hidden" type="button">Показать решение</button>
+              <pre id="practiceSolutionBox" class="solution-box hidden"></pre>
+            </section>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner footer-inner-wide">
+      <div>
+        <p class="footer-title">Hexlet College Portal</p>
+        <p>Учебный мини-портал колледжа.</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Главная</a>
+        <a href="stats.html">Прогресс</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/course.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>
